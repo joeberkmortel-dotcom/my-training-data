@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-25T16:52:28.240712",
+    "last_updated": "2026-12-25T21:53:22.453751",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -448,7 +448,7 @@
     "p_max": null,
     "power_model_source": "unavailable",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-25T16:52:28.239447",
+    "calculation_timestamp": "2026-12-25T21:53:22.452911",
     "data_quality": {
       "hrv_data_points": 1,
       "rhr_data_points": 5,
